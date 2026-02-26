@@ -1,0 +1,15 @@
+*.zip
+*.tar.gz
+*.7z
+*.rar
+lib/
+bin/
+include/
+share/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+node/
+*.log
